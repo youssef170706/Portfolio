@@ -19,6 +19,7 @@ en: {
  c_t:"Data Analysis Workshop", c_d:"September 27, 2026", c_h:"Click the certificate to view it larger.",
  pb_t:"Phone Book", pb_d:"A C++ console application that lists contacts and finds them by name or phone number, with exact and prefix search.",
  c_v:"Verify certificate", calc_d:"August 29, 2026", la_d:"August 21, 2026", py_d:"June 28, 2026",
+ ss_d:"A 2D pixel-art puzzle-adventure built in C++ with OpenGL/FreeGLUT, where you guide Bolt, a small lab robot, through four rooms, collecting keys, dodging lasers and patrol robots, and solving timed puzzles to escape. Built by a team of four.",
  rights:"All rights reserved.",
 
 },
@@ -42,6 +43,7 @@ ar: {
  c_t:"ورشة تحليل البيانات", c_d:"27 سبتمبر 2026", c_h:"اضغط على الشهادة لعرضها بحجم أكبر.",
  pb_t:"دليل الهاتف", pb_d:"تطبيق سطر أوامر بلغة C++ يعرض جهات الاتصال ويبحث عنها بالاسم أو رقم الهاتف، بالمطابقة الكاملة أو ببداية الاسم أو الرقم.",
  c_v:"التحقق من الشهادة", calc_d:"29 أغسطس 2026", la_d:"21 أغسطس 2026", py_d:"28 يونيو 2026",
+ ss_d:"لعبة ألغاز ومغامرة ثنائية الأبعاد بأسلوب البكسل، مبنية بلغة C++ باستخدام OpenGL/FreeGLUT، تقود فيها Bolt، روبوت مختبر صغير، عبر أربع غرف، فتجمع المفاتيح وتتفادى أشعة الليزر وروبوتات الحراسة وتحل ألغازًا محددة بوقت لتهرب. من تطوير فريق من أربعة أفراد.",
  rights:"جميع الحقوق محفوظة.",
 
 }};
