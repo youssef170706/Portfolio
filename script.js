@@ -17,6 +17,8 @@ en: {
  p_team:"Team Project", p_live:"Live Demo",
  p_d:"A machine learning system that predicts customer churn and helps businesses identify customers who are likely to leave. It uses machine learning models to analyze customer data and serves predictions through an interactive Streamlit application.",
  c_t:"Data Analysis Workshop", c_d:"September 27, 2026", c_h:"Click the certificate to view it larger.",
+ pb_t:"Phone Book", pb_d:"A C++ console application that lists contacts and finds them by name or phone number, with exact and prefix search.",
+ c_v:"Verify certificate", calc_d:"August 29, 2026", la_d:"August 21, 2026", py_d:"June 28, 2026",
  rights:"All rights reserved.",
 
 },
@@ -38,6 +40,8 @@ ar: {
  p_team:"مشروع جماعي", p_live:"عرض مباشر",
  p_d:"نظام تعلم آلة يتنبأ بانسحاب العملاء ويساعد الشركات على تحديد العملاء المحتمل مغادرتهم. يستخدم نماذج تعلم آلة لتحليل بيانات العملاء ويعرض التنبؤات عبر تطبيق Streamlit تفاعلي.",
  c_t:"ورشة تحليل البيانات", c_d:"27 سبتمبر 2026", c_h:"اضغط على الشهادة لعرضها بحجم أكبر.",
+ pb_t:"دليل الهاتف", pb_d:"تطبيق سطر أوامر بلغة C++ يعرض جهات الاتصال ويبحث عنها بالاسم أو رقم الهاتف، بالمطابقة الكاملة أو ببداية الاسم أو الرقم.",
+ c_v:"التحقق من الشهادة", calc_d:"29 أغسطس 2026", la_d:"21 أغسطس 2026", py_d:"28 يونيو 2026",
  rights:"جميع الحقوق محفوظة.",
 
 }};
